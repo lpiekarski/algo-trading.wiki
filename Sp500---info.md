@@ -1,4 +1,7 @@
-	Trend indicators 
+TEST ! 
+
+
+Trend indicators 
 	All kind of moving averages (SMA – simple moving average, exponential moving average, double exponential moving average, Kaufman’s moving adaptive average)
 	BB (Bolinger Bands) 
 	Moving average + - std. Upper (+std) and lower (-std) 
