@@ -1,12 +1,12 @@
-1. ## Model validations 
+## 1. Model validations 
 * statistics etc
 * Accuracy 
 
-2. ## strategies validations
+## 2. strategies validations
 * Ratios etc
 * Sharpe ratio, 
 
-3. ## Benchmark returns comparison
+## 3. Benchmark returns comparison
 General idea of Benchmark is if our strategy performs better than do nothing. The performance in comparison to do very few but very effective trades. In the other words, Benchmark is how much it was possible to milk out of markets.
 
 Strategies: 
