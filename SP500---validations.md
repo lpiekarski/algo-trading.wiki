@@ -3,8 +3,15 @@
 * Accuracy 
 
 ## 2. strategies validations
-* Ratios etc
-* Sharpe ratio, 
+* Compounded Annual Growth Rate
+* Calmar Ratio
+* Downside Deviation
+* Jensen's Alpha
+* Log Max Drawdown
+* Max Drawdown
+* Pure Profit Score
+* Sharpe Ratio
+* Sortino Ratio
 
 ## 3. Benchmark returns comparison
 General idea of Benchmark is if our strategy performs better than do nothing. The performance in comparison to do very few but very effective trades. In the other words, Benchmark is how much it was possible to milk out of markets.
