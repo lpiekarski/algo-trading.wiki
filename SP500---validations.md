@@ -1,5 +1,4 @@
 ## 1. Model validations 
-* statistics etc
 * Accuracy 
 
 ## 2. strategies validations
