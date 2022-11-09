@@ -57,20 +57,21 @@ Are based on the traded volume
 	Moving average of something 
 
 ## 6. Based on Option Market 
-Some Put/Call 
-We can calculate prices of options 
-Put/Call ratios 
+Some Put/Call <br>
+We can calculate prices of options <br>
+Put/Call ratios <br>
 
 ## 7. Based on information outside OHLCV
-*  VIX could work very well
+*  VIX <br>
+could work very well
 *  Financial Statement Analysis 
-*  *  Ratios (used for single company but we could try to wage them across all stocks from the index) 
-*  *   *    Liquidity
-*  *   *    Profitability
-*  *   *    Solvency
-*  *   *    Turnover
-*  *   *    Earnings
-*  *   *    	P/E
+*  Ratios (used for single company but we could try to wage them across all stocks from the index) 
+*  *   Liquidity
+*  *   Profitability
+*  *   Solvency
+*  *   Turnover
+*  *   Earnings
+*  *   *  P/E
 *  Dollar strength index 
 *  Macroeconomic data 
 *  *   Inflation
