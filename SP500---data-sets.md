@@ -14,7 +14,7 @@ Tick data ! can be very useful + M1
 Since 2012 
 ## 3. Tick data
 https://www.tickdata.com/ <br>
-## 4. 
+## 4. Tickstory
 https://tickstory.com/back-testing-in-metatrader-5-with-99-modelling-quality/ <br>
 S&P500
 Volume
