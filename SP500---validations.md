@@ -2,7 +2,8 @@
 * Accuracy 
 
 ## 2. strategies validations
-* Compounded Annual Growth Rate
+* Compounded Annual Growth Rate <br>
+The compound annual growth rate is the rate of return (RoR) that would be required for an investment to grow from its beginning balance to its ending balance, assuming the profits were reinvested at the end of each period of the investment’s life span.
 * Calmar Ratio
 * Downside Deviation
 * Jensen's Alpha
