@@ -77,7 +77,7 @@ Put/Call ratios <br>
 *  * % of stocks above 200 SMA
 *  * % of stocks up/down day 
 *  * etc.
-## 7. Based on information outside OHLCV
+## 8. Based on information outside OHLCV
 *  VIX <br>
 could work very well
 *  Dollar strength index 
