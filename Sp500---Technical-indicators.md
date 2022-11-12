@@ -61,9 +61,7 @@ Some Put/Call <br>
 We can calculate prices of options <br>
 Put/Call ratios <br>
 
-## 7. Based on information outside OHLCV
-*  VIX <br>
-could work very well
+## 6. Based on stocks in SP500
 *  Financial Statement Analysis 
 *  Ratios (used for single company but we could try to wage them across all stocks from the index) 
 *  *   Liquidity
@@ -72,6 +70,16 @@ could work very well
 *  *   Turnover
 *  *   Earnings
 *  *   *  P/E
+* Different sectors wages across SP500 index
+*  *	Tech stocks 
+*  *	Energy stocks
+* Stocks info 
+*  * % of stocks above 200 SMA
+*  * % of stocks up/down day 
+*  * etc.
+## 7. Based on information outside OHLCV
+*  VIX <br>
+could work very well
 *  Dollar strength index 
 *  Macroeconomic data 
 *  *   Inflation
@@ -83,6 +91,3 @@ could work very well
 *  *    fear and greed index
 * Bond Market
 *  *	Should be better then Interest rates as its market traded
-* Different sectors wages across SP500 index
-*  *	Tech stocks 
-*  *	Energy stocks
