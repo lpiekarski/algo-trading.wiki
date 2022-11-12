@@ -56,12 +56,12 @@ Are based on the traded volume
 	For example RSI of something
 	Moving average of something 
 
-## 6. Based on Option Market 
+## 6. Based on the Option Market 
 Some Put/Call <br>
 We can calculate prices of options <br>
 Put/Call ratios <br>
 
-## 6. Based on stocks in SP500
+## 7. Based on stocks in SP500
 *  Financial Statement Analysis 
 *  Ratios (used for single company but we could try to wage them across all stocks from the index) 
 *  *   Liquidity
