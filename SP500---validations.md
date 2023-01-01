@@ -39,3 +39,6 @@ Any model with higher grade then C should be consider, on the basis of Benchmark
 Another take would be some popular strategies like DCA (dollar cost averaging) 
 
 Different validations methods for strategies with "reinvesting" and without (stable tradable depo) should be consider. 
+
+## 4. Monte Carlo simulations 
+* in progress  
