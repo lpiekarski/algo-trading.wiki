@@ -1,0 +1,1 @@
+- Base Best_decision label not on constant 1% of price change but rather on percentage of the price variance/std
